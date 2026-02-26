@@ -1,0 +1,38 @@
+[
+  {
+    "id": "seed-zeljo-sarajevo",
+    "name": "Ćevabdžinica Željo",
+    "category": "Ćevabdžinica",
+    "tags": ["cevapi"],
+    "address": "Kundurdžiluk 19",
+    "city": "Sarajevo",
+    "latitude": 43.8599,
+    "longitude": 18.4289,
+    "phone": "+387 33 123 456",
+    "website": ""
+  },
+  {
+    "id": "seed-ferhatovic-sarajevo",
+    "name": "Ćevabdžinica Petica Ferhatović",
+    "category": "Ćevabdžinica",
+    "tags": ["cevapi"],
+    "address": "Bravadžiluk 21",
+    "city": "Sarajevo",
+    "latitude": 43.8595,
+    "longitude": 18.4295,
+    "phone": "",
+    "website": ""
+  },
+  {
+    "id": "seed-bosanska-kuca-sarajevo",
+    "name": "Bosanska kuća",
+    "category": "Bosnian restaurant",
+    "tags": ["burek", "sarma", "cevapi"],
+    "address": "Some Sarajevo Street",
+    "city": "Sarajevo",
+    "latitude": 43.8570,
+    "longitude": 18.4300,
+    "phone": "",
+    "website": ""
+  }
+]
